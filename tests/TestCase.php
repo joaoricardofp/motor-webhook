@@ -3,6 +3,7 @@
 namespace Tests;
 
 use Illuminate\Foundation\Testing\TestCase as BaseTestCase;
+<<<<<<< HEAD
 use Laravel\Fortify\Features;
 
 abstract class TestCase extends BaseTestCase
@@ -13,4 +14,10 @@ abstract class TestCase extends BaseTestCase
             $this->markTestSkipped($message ?? "Fortify feature [{$feature}] is not enabled.");
         }
     }
+=======
+
+abstract class TestCase extends BaseTestCase
+{
+    //
+>>>>>>> origin/main
 }

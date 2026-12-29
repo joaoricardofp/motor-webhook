@@ -41,7 +41,10 @@ class HandleInertiaRequests extends Middleware
             'auth' => [
                 'user' => $request->user(),
             ],
+<<<<<<< HEAD
             'sidebarOpen' => ! $request->hasCookie('sidebar_state') || $request->cookie('sidebar_state') === 'true',
+=======
+>>>>>>> origin/main
         ];
     }
 }

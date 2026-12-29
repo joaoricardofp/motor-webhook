@@ -1,6 +1,10 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
+<<<<<<< HEAD
     "name": "laravel/react-starter-kit",
+=======
+    "name": "laravel/blank-react-starter-kit",
+>>>>>>> origin/main
     "type": "project",
     "description": "The skeleton application for the Laravel framework.",
     "keywords": [
@@ -11,8 +15,11 @@
     "require": {
         "php": "^8.3",
         "inertiajs/inertia-laravel": "^3.0",
+<<<<<<< HEAD
         "laravel/chisel": "^0.1.0",
         "laravel/fortify": "^1.45.0",
+=======
+>>>>>>> origin/main
         "laravel/framework": "^13.17",
         "laravel/tinker": "^3.0",
         "laravel/wayfinder": "^0.1.14"
@@ -98,10 +105,14 @@
     },
     "extra": {
         "laravel": {
+<<<<<<< HEAD
             "dont-discover": [],
             "installer": {
                 "post-create-project": []
             }
+=======
+            "dont-discover": []
+>>>>>>> origin/main
         }
     },
     "config": {
@@ -113,6 +124,10 @@
             "php-http/discovery": true
         }
     },
+<<<<<<< HEAD
     "minimum-stability": "stable",
     "prefer-stable": true
+=======
+    "minimum-stability": "stable"
+>>>>>>> origin/main
 }
